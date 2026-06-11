@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Database (regenerated at startup)
+backend/footballiq.db
+backend/data/
+
+# ML Models (regenerated at startup)
+backend/models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
